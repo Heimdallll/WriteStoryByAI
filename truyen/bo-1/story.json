@@ -1,13 +1,73 @@
 {
-  "title": "Bộ 1",
+  "title": "Ta Chỉ Muốn Bán Một Tấm Thẻ Tre",
   "author": "Đế Hoàng",
   "cover": "cover.png",
   "status": "ongoing",
   "genres": [
-    "Huyền Huyễn",
-    "Phiêu Lưu"
+    "Huyền Bí",
+    "Phiêu Lưu",
+    "Lãng Mạn"
   ],
   "tags": [
-    "Nguyên Sang"
-  ]
+    "Nguyên Sang",
+    "Đô Thị",
+    "Trừ Ma",
+    "Yêu Quái",
+    "Thần Linh",
+    "Hài Hước"
+  ],
+  "arcs": [
+    {
+      "id": "quyen-1",
+      "number": 1,
+      "title": "Quyển 1: Thẻ Tre"
+    },
+    {
+      "id": "quyen-2",
+      "number": 2,
+      "title": "Quyển 2: Bước Vào Thế Giới Âm"
+    },
+    {
+      "id": "quyen-3",
+      "number": 3,
+      "title": "Quyển 3: Yêu Quái & Nhân Gian"
+    },
+    {
+      "id": "quyen-4",
+      "number": 4,
+      "title": "Quyển 4: Thần Linh Lộ Diện"
+    },
+    {
+      "id": "quyen-5",
+      "number": 5,
+      "title": "Quyển 5: Âm Mưu Cổ Đại"
+    },
+    {
+      "id": "quyen-6",
+      "number": 6,
+      "title": "Quyển 6: Đại Chiến Sơ Khởi"
+    },
+    {
+      "id": "quyen-7",
+      "number": 7,
+      "title": "Quyển 7: Thần Linh Chi Chiến"
+    },
+    {
+      "id": "quyen-8",
+      "number": 8,
+      "title": "Quyển 8: Hậu Chiến & Lựa Chọn"
+    },
+    {
+      "id": "quyen-9",
+      "number": 9,
+      "title": "Quyển 9: Trăm Vạn Năm Chờ Đợi"
+    },
+    {
+      "id": "quyen-10",
+      "number": 10,
+      "title": "Quyển 10: Trở Về"
+    }
+  ],
+  "subtitle": "Đinh Việt rao bán một tấm thẻ tre. Đêm ấy, tay cậu tự viết chữ cổ.",
+  "synopsis": "Đinh Việt chẳng đọc nổi một chữ trên tấm thẻ tre nhặt được trong hang. Chuyện ấy không cản cậu rao bán nó trên hội đồ cổ với lời cam đoan “cổ vật nghìn năm”. Điều khiến cậu chột dạ là có người chịu trả cao hơn cả giá cậu bịa ra.\n\nĐêm trước ngày giao hàng, ngón tay Việt tự viết ra những chữ khắc trên thẻ. Cậu đi khám. Bác sĩ bảo do căng thẳng, khuyên về quê nghỉ ngơi.\n\nVề quê, Việt tìm được một vị sư già ở ngôi chùa đổ nát. Cuối cùng cũng có người đọc được mấy chữ kia.\n\nChỉ có điều, thầy đã mất từ lâu."
 }
